@@ -1,0 +1,30 @@
+1 - Open the terminal
+
+
+2 - Run "npm install"
+
+- This step will create folder called "node_modules" which is responsible 
+for saving all packages/dependencies folders and files which are necessary  
+to run the project.
+
+- These packages and dependencies are in the package.json as names but in "node_modules" is contains the files and setups 
+for these dependencies:
+
+mongoose/express/dotenv/cors/nodemon
+
+- node_modules --> should be deleted when sending or uploading the project code as its size more than 200 MB.
+
+3 - Dont forget to put your mongodb URL in the .env file
+
+4 - Run/Write in the terminal "npm start" or "npm run dev"
+
+5 - The terminal should be like this 
+
+[nodemon] to restart at any time, enter `rs`
+[nodemon] watching path(s): *.*
+[nodemon] watching extensions: js,mjs,cjs,json
+[nodemon] starting `node index.js`
+Connecting to server......
+Server now listening on port 4000
+Now you can run localhost:4000 and see a message
+Connected to mongodb successfully
